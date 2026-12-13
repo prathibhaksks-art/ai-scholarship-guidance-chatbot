@@ -1,1 +1,0 @@
-# ai-scholarship-guidance-chatbot
