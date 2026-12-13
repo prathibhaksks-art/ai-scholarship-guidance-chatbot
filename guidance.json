@@ -1,0 +1,145 @@
+{
+  "sop": {
+    "title": "Statement of Purpose (SOP) & Scholarship Essays",
+    "keywords": ["sop", "statement of purpose", "essay", "motivation letter", "personal statement", "cover letter"],
+    "summary": "A strong AI scholarship SOP connects your past technical foundation, specific research/career goals, why this university/country, and the real-world impact you aim to create.",
+    "sections": [
+      {
+        "heading": "Recommended 5-Paragraph Structure (800-1,000 words)",
+        "points": [
+          "1. Hook & Core Motivation: Start with a concrete moment, problem, or project that sparked your focus in AI/CS—avoid generic quotes.",
+          "2. Academic & Technical Foundation: Highlight key coursework (Linear Algebra, ML, Algorithms), grades, and 2-3 high-impact projects with measurable outcomes (metrics, datasets, GitHub/papers).",
+          "3. Research or Industry Experience: Explain what you built, your specific contribution, challenges solved, and what skills you gained.",
+          "4. Why This Program & Scholarship: Name 2-3 specific labs, professors, or courses and explain how they fit your exact goals.",
+          "5. Future Vision & Societal Impact: Describe your 3-5 year goal and how the scholarship multiplies your impact back home or globally."
+        ]
+      },
+      {
+        "heading": "Common Mistakes to Avoid",
+        "points": [
+          "Copy-pasting the same generic essay across different scholarships (e.g., Chevening emphasizes leadership; ETH ESOP emphasizes research depth).",
+          "Listing achievements without explaining *why* they matter or what you learned.",
+          "Exceeding strict word limits or ignoring prompt questions."
+        ]
+      }
+    ]
+  },
+  "lor": {
+    "title": "Letters of Recommendation (LOR)",
+    "keywords": ["lor", "recommendation", "referee", "reference letter", "recommender"],
+    "summary": "Scholarship committees rely on LORs to verify your technical rigor, independence, and leadership relative to your peers.",
+    "sections": [
+      {
+        "heading": "Who to Ask & When",
+        "points": [
+          "Choose 2 academic referees (thesis advisor, ML/CS professor) + 1 industry/research supervisor if you have work experience.",
+          "Ask 6-8 weeks before the deadline; a specific, enthusiastic letter from a lecturer who supervised your project beats a vague letter from a famous dean.",
+          "Provide a 'Recommender Packet': your CV, draft SOP, transcript, list of projects done with them, and exact deadlines."
+        ]
+      },
+      {
+        "heading": "What Makes an LOR Stand Out",
+        "points": [
+          "Concrete anecdotes (e.g., 'Ranked top 2% in Deep Learning; debugged and improved our model F1 by 11%').",
+          "Explicit comparison to cohorts ('Best undergraduate researcher I have mentored in 5 years').",
+          "Alignment with scholarship values (leadership for Chevening/Fulbright, research originality for NVIDIA/Gates Cambridge)."
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "title": "Essential Scholarship Document Checklist",
+    "keywords": ["document", "documents", "checklist", "transcript", "ielts", "toefl", "gre", "gate", "cv", "resume", "passport"],
+    "summary": "Having verified documents ready 2 months before deadlines prevents last-minute disqualifications.",
+    "sections": [
+      {
+        "heading": "Core Academic & Identity Documents",
+        "points": [
+          "Official Transcripts & Degree/Provisional Certificates (plus official GPA conversion/grading scale if applicable).",
+          "Valid Passport (check expiry >= 6-12 months beyond intended travel).",
+          "Standardized Tests: IELTS (6.5-7.5) / TOEFL (90-105+); GRE (optional for many AI programs, required for some US universities); GATE (for Indian M.Tech / Reliance PG)."
+        ]
+      },
+      {
+        "heading": "Application & Financial Documents",
+        "points": [
+          "Academic CV (1-2 pages: Education, Publications/Projects with links, Technical Stack, Experience, Awards).",
+          "Statement of Purpose / Personal Essays & Research Proposal (especially for PhD, MEXT, ETH ESOP).",
+          "2-3 Letters of Recommendation on official institutional letterhead.",
+          "Income certificate / tax returns / bank statements (required for need-based or merit-cum-means awards like Reliance, AICTE Pragati)."
+        ]
+      }
+    ]
+  },
+  "interview": {
+    "title": "Scholarship Interview Preparation",
+    "keywords": ["interview", "panel", "questions", "prepare", "mock"],
+    "summary": "Scholarship panels test clarity of thought, authenticity, technical depth, and why investing in you yields high future impact.",
+    "sections": [
+      {
+        "heading": "Most Frequent Panel Questions",
+        "points": [
+          "'Walk us through your most challenging AI/technical project and your exact role.'",
+          "'Why this specific country, university, and scholarship—and why not study elsewhere?'",
+          "'Describe a time you led a team through conflict or failure.' (Use STAR: Situation, Task, Action, Result).",
+          "'What are your concrete career plans 5 years after graduating, and how does your home country/community benefit?'"
+        ]
+      },
+      {
+        "heading": "Tactical Tips",
+        "points": [
+          "Re-read every word of your submitted SOP and CV—interviewers probe directly from your claims.",
+          "Prepare a crisp 60-second introduction and 2 thoughtful questions for the panel.",
+          "For technical AI fellowships (MBZUAI, NVIDIA, Inlaks), review linear algebra, probability, ML fundamentals, and your thesis methodology."
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "12-Month Scholarship Application Timeline",
+    "keywords": ["timeline", "when to apply", "schedule", "month", "plan", "roadmap"],
+    "summary": "Most major international scholarships open 9 to 12 months before the academic intake (usually September/October intake).",
+    "sections": [
+      {
+        "heading": "Recommended Preparation Roadmap",
+        "points": [
+          "10-12 Months Prior (Jul-Sep): Shortlist 6-8 target scholarships & universities; take IELTS/TOEFL/GRE; start building 1-2 strong AI portfolio projects or papers.",
+          "8-10 Months Prior (Sep-Nov): Major deadlines open/close (Knight-Hennessy, Chevening, DAAD, Vanier, Gates Cambridge US, ETH ESOP early prep, Reliance).",
+          "5-8 Months Prior (Dec-Mar): Erasmus Mundus, Gates Cambridge Intl, Google DeepMind, MBZUAI, Inlaks, J.N. Tata, Australia Awards.",
+          "2-5 Months Prior (Mar-Jun): Interviews, final offers, visa applications, and pre-departure formalities."
+        ]
+      }
+    ]
+  },
+  "cv": {
+    "title": "Crafting an AI/STEM Scholarship CV",
+    "keywords": ["cv", "resume", "portfolio", "github", "projects", "publications"],
+    "summary": "An academic/scholarship CV highlights research potential, technical depth, quantifiable impact, and leadership cleanly in 1-2 pages.",
+    "sections": [
+      {
+        "heading": "High-Impact CV Sections",
+        "points": [
+          "Education: Include GPA/CGPA, class rank/percentile, and relevant AI/Math coursework.",
+          "Research & Publications: List papers (NeurIPS/ICML/workshops/arXiv), thesis title, and advisor name.",
+          "Technical Projects: Use Action + Method + Metric (e.g., 'Fine-tuned LoRA on Llama-3 for medical QA, improving exact-match accuracy by 14%'). Include clickable GitHub/demo links.",
+          "Leadership, Awards & Volunteering: Hackathons won, teaching assistantships, open-source contributions, or mentoring."
+        ]
+      }
+    ]
+  },
+  "scams": {
+    "title": "How to Avoid Scholarship Scams",
+    "keywords": ["scam", "fake", "fraud", "legit", "verify", "safe", "fee"],
+    "summary": "Legitimate scholarships never charge application processing fees to 'guarantee' an award or ask for bank PINs/crypto payments.",
+    "sections": [
+      {
+        "heading": "Red Flags to Watch Out For",
+        "points": [
+          "Requests for upfront 'processing', 'registration', or 'release' fees via wire transfer or UPI.",
+          "Emails from free webmail addresses (@gmail.com) claiming you won a scholarship you never applied to.",
+          "Always verify directly on official `.edu`, `.ac.uk`, `.gov`, `.europa.eu`, or verified foundation domains."
+        ]
+      }
+    ]
+  }
+}
