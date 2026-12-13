@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScholarAI — AI Scholarship Guidance Chatbot</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">🎓</div>
+        <div>
+          <h1>ScholarAI</h1>
+          <p>AI Scholarship Guidance</p>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Student Profile</h2>
+          <button id="resetBtn" class="btn-link" type="button">Reset</button>
+        </div>
+        <form id="profileForm" class="profile-form">
+          <label>
+            <span>Degree Level</span>
+            <select id="degree" name="degree">
+              <option value="">Any Degree</option>
+              <option value="bachelors">Bachelor's / B.Tech</option>
+              <option value="masters">Master's / M.Tech / MSc</option>
+              <option value="phd">PhD / Doctoral</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Field of Study</span>
+            <select id="field" name="field">
+              <option value="">Any AI / STEM Field</option>
+              <option value="artificial intelligence">Artificial Intelligence</option>
+              <option value="machine learning">Machine Learning</option>
+              <option value="data science">Data Science</option>
+              <option value="computer science">Computer Science</option>
+              <option value="robotics">Robotics</option>
+              <option value="natural language processing">NLP / LLMs</option>
+              <option value="computer vision">Computer Vision</option>
+              <option value="stem">STEM / Engineering</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Target Country</span>
+            <select id="country" name="country">
+              <option value="">Any Destination</option>
+              <option value="usa">USA</option>
+              <option value="uk">UK</option>
+              <option value="europe">Europe (General)</option>
+              <option value="germany">Germany</option>
+              <option value="canada">Canada</option>
+              <option value="india">India</option>
+              <option value="switzerland">Switzerland</option>
+              <option value="uae">UAE</option>
+              <option value="japan">Japan</option>
+              <option value="australia">Australia</option>
+            </select>
+          </label>
+
+          <div class="two-col">
+            <label>
+              <span>Origin / Nationality</span>
+              <input id="nationality" name="nationality" type="text" placeholder="e.g. India" />
+            </label>
+            <label>
+              <span>GPA (4.0) or CGPA (10)</span>
+              <input id="gpa" name="gpa" type="number" step="0.01" min="0" max="10" placeholder="e.g. 3.7 or 8.5" />
+            </label>
+          </div>
+
+          <div class="two-col">
+            <label>
+              <span>Funding</span>
+              <select id="funding_preference" name="funding_preference">
+                <option value="">Any Funding</option>
+                <option value="full">Fully Funded</option>
+                <option value="partial">Partial / Grant</option>
+              </select>
+            </label>
+            <label>
+              <span>Focus Group</span>
+              <select id="focus_group" name="focus_group">
+                <option value="">General</option>
+                <option value="women">Women in Tech/STEM</option>
+                <option value="underrepresented">Underrepresented</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">Find Matching Scholarships</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Application Coaching</h2>
+        <div class="quick-topics">
+          <button type="button" class="topic-btn" data-prompt="How do I write a strong Statement of Purpose (SOP)?">✍️ SOP Guide</button>
+          <button type="button" class="topic-btn" data-prompt="Tips for Letters of Recommendation (LOR)">📩 LOR Tips</button>
+          <button type="button" class="topic-btn" data-prompt="What documents are needed for scholarship applications?">📄 Checklist</button>
+          <button type="button" class="topic-btn" data-prompt="How to prepare for a scholarship interview?">🎤 Interview</button>
+          <button type="button" class="topic-btn" data-prompt="Show a 12-month scholarship application timeline">🗓️ Timeline</button>
+          <button type="button" class="topic-btn" data-prompt="How to write an academic CV for AI scholarships?">💼 Academic CV</button>
+        </div>
+      </section>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <div>
+          <h2>AI Scholarship Guidance Counselor</h2>
+          <p id="engineStatus" class="status-pill">Local TF-IDF + Eligibility Engine</p>
+        </div>
+        <button id="browseAllBtn" class="btn-secondary" type="button">Browse All Scholarships</button>
+      </header>
+
+      <div id="chatLog" class="chat-log" aria-live="polite"></div>
+
+      <div id="suggestions" class="suggestions"></div>
+
+      <form id="chatForm" class="chat-input-bar">
+        <input
+          id="chatInput"
+          type="text"
+          autocomplete="off"
+          placeholder="Ask e.g. 'I am from India with 8.6 CGPA looking for fully funded AI Masters in Europe'..."
+        />
+        <button id="sendBtn" type="submit" class="btn-primary">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <dialog id="catalogDialog" class="catalog-dialog">
+    <div class="dialog-header">
+      <h3>Curated Scholarship Catalog</h3>
+      <button id="closeDialogBtn" type="button" class="btn-link">Close</button>
+    </div>
+    <input id="catalogFilter" type="search" class="catalog-filter" placeholder="Filter by name, country, degree, or tag..." />
+    <div id="catalogList" class="catalog-list"></div>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
